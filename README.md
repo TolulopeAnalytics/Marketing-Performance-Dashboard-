@@ -1,12 +1,12 @@
 # Marketing Performance Dashboard
 
-## Project Overview
-This Power BI dashboard analyzes marketing performance across campaigns, channels, and time periods to help stakeholders monitor budget, revenue, and profitability.
+## Overview
+This project analyzes marketing campaign performance using Power BI.
 
 ## Dashboard Features
 - Budget, Revenue, and Profit KPIs
-- Top 5 Performing Campaigns
-- Revenue Trend by Month
+- Top 5 Campaigns
+- Revenue by Month
 - Revenue by Quarter
 - Most Effective Marketing Channel
 
@@ -16,12 +16,11 @@ This Power BI dashboard analyzes marketing performance across campaigns, channel
 - DAX
 - Excel
 
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
+
 ## Key Insights
 - Black Friday Ads generated the highest revenue.
-- Advertising was the most effective marketing channel.
-- Revenue peaked in November and gradually declined afterwards.
-
-## Files
-- Marketing Dashboard.pbix
-- Dataset.xlsx
-- Dashboard Screenshot
+- Ads were the most effective marketing channel.
+- Revenue peaked in November.
