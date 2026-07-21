@@ -75,11 +75,11 @@ This dashboard provides a centralized view of these metrics to support data-driv
 
 ## 👤 About Me
 
-Hi, I'm **Tolulope Talabi**, an aspiring Data Analyst passionate about transforming data into meaningful insights through interactive dashboards and data visualization.
+Hi, I'm **Tolulope Talabi**, a Data Analyst passionate about transforming data into meaningful insights through interactive dashboards and data visualization.
 
 ### 📫 Connect with me
 
-- LinkedIn: *(Add your LinkedIn profile here)*
+- LinkedIn: *([Add your LinkedIn profile here](http://linkedin.com/in/tolulopetalabi))*
 - GitHub: https://github.com/TolulopeAnalytics
 
 ---
