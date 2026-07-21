@@ -18,7 +18,7 @@ This project analyzes marketing campaign performance using Power BI.
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](Marketing Performance Dashboard.png)
 
 ## Key Insights
 - Black Friday Ads generated the highest revenue.
