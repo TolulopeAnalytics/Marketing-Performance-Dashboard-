@@ -79,7 +79,7 @@ Hi, I'm **Tolulope Talabi**, a Data Analyst passionate about transforming data i
 
 ### 📫 Connect with me
 
-- LinkedIn: *([Add your LinkedIn profile here](http://linkedin.com/in/tolulopetalabi))*
+- LinkedIn: *(http://linkedin.com/in/tolulopetalabi)*
 - GitHub: https://github.com/TolulopeAnalytics
 
 ---
